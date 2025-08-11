@@ -1,0 +1,28 @@
+body{
+
+    background-color: cornflowerblue;
+
+}
+fieldset{
+
+    background-color: aqua;
+    font-size: 50px;
+    font-family:'Times New Roman', Times, serif;
+    width: 500px;
+    border-radius:50px;
+
+}
+p{
+
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: aquamarine;
+    border-radius: 100px;
+
+}
+#centralizarBody{
+
+    padding-top: 200px;
+    padding-left: 700px;
+
+
+}
